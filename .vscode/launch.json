@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Web App: FastAPI + React UI (port 8000)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["backend.app:app", "--host", "127.0.0.1", "--port", "8000"],
+      "jinja": true,
+      "justMyCode": true
+    },
+    {
+      "name": "Train AlphaZero on RTX 4050 GPU",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "connect4_ai.train_cli",
+      "args": ["--iterations", "20", "--games-per-iter", "128", "--parallel-games", "128", "--mcts-sims", "160"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Pytest Suite",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-v"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
