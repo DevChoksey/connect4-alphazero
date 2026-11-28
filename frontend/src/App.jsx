@@ -4,6 +4,7 @@ import { BoardWithMCTS } from './components/BoardWithMCTS.jsx';
 import { ConfidenceChart } from './components/ConfidenceChart.jsx';
 import { TrainingCharts } from './components/TrainingCharts.jsx';
 import { MathLab } from './components/MathLab.jsx';
+import { DeveloperFooter } from './components/DeveloperFooter.jsx';
 import { apiClient } from './engine/apiClient.js';
 
 const EMPTY_GRID = Array.from({ length: 6 }, () => Array(7).fill(0));
@@ -540,6 +541,8 @@ export default function App() {
       )}
 
       {activeTab === 'math' && <MathLab mcts={mctsInfo} />}
+
+      <DeveloperFooter />
     </div>
   );
 }

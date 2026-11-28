@@ -122,3 +122,14 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m connect4_ai.export_browser
 Set-Location frontend; npm ci && npm run build
 ```
+
+---
+
+## Author & Contact
+
+**Dev Choksey**
+- **Email**: [chokseydev@gmail.com](mailto:chokseydev@gmail.com)
+- **WhatsApp**: [+91 8989535387](https://wa.me/918989535387)
+- **LinkedIn**: [linkedin.com/in/dev-choksey-337982322](https://www.linkedin.com/in/dev-choksey-337982322)
+- **Instagram**: [@im.____dev](https://www.instagram.com/im.____dev/)
+- **GitHub**: [github.com/DevChoksey](https://github.com/DevChoksey)
